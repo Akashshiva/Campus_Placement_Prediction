@@ -31,29 +31,6 @@ Python · Streamlit · scikit-learn · Pandas · NumPy · Docker
 └── Dockerrun.aws.json                 # Elastic Beanstalk configuration
 ```
 
-## Getting Started
-
-### Installation
-
-```bash
-git clone https://github.com/Akashshiva/Campus_Placement_Prediction.git
-cd Campus_Placement_Prediction
-python -m venv .venv
-# Windows
-.venv\Scripts\activate
-# macOS/Linux
-source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-### Run Locally
-
-```bash
-streamlit run app.py
-```
-
-Open the local URL shown by Streamlit, complete the form, and select **Predict Placement**.
-
 ## Input Variables
 
 The model uses student information including gender, school and college percentages, education boards and specialization, work experience, employability-test score, and MBA specialization.
@@ -62,7 +39,3 @@ The model uses student information including gender, school and college percenta
 
 - This is an educational project; it should not be used as the sole basis for hiring or academic decisions.
 - Predictions reflect the dataset and modeling choices used during training and may not generalize to other institutions or populations.
-
-## License
-
-No license has been specified. Add a license before using or distributing this project beyond personal or educational purposes.
